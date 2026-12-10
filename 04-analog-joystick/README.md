@@ -117,18 +117,93 @@ Independent multimeter measurements
 provide a useful method of verifying
 sensor signal behavior.
 
-## 11. Supporting Evidence
 
-- Arduino source code
-- Circuit configuration photographs
-- Serial Monitor screenshots
-- Multimeter measurements
-- Functional test results
+## 11. Supporting Photographic Evidence
+
+### 11.1 Hardware Configuration
+
+#### Arduino Pin Connections
+
+![Arduino Pin Connections](arduino-pin-connections.webp)
+
+Arduino Uno analog input and power connections.
+
+#### Complete Circuit Configuration
+
+![Circuit Configuration](circuit-configuration.webp)
+
+Complete analog instrumentation circuit.
+
+#### Joystick Module
+
+![Joystick Module](joystick-top-view.jpeg)
+
+Two-axis joystick used for analog position monitoring.
+
+#### Breadboard Installation
+
+![Breadboard Installation](joystick-breadboard-mount.jpeg)
+
+Direct breadboard mounting to accommodate
+available jumper wires.
+
+### 11.2 Functional Test Evidence
+
+#### Test 01 — Center Position
+
+![Center Position](center-position.jpeg)
+
+Result: PASS
+
+#### Test 02 — Left Position
+
+![Left Position](left-position.jpeg)
+
+Result: PASS
+
+#### Test 03 — Right Position
+
+![Right Position](right-position.jpeg)
+
+Result: PASS
+
+#### Test 04 — Forward Position
+
+![Forward Position](forward-position.jpeg)
+
+Result: PASS
+
+#### Test 05 — Backward Position
+
+![Backward Position](backward-position.jpeg)
+
+Result: PASS
+
+### 11.3 Verification Summary
+
+- Functional tests completed: 5
+- Functional tests passed: 5
+- Functional test success rate: 100%
+- Hardware photographs: 4
+- Functional test screenshots: 5
+- Independent multimeter measurements: 2
+- Multimeter photographic evidence: Not available
 
 ## 12. Status
 
-Practical exercise: Complete.
-Functional verification: Passed.
-README documentation: Complete.
-Source code upload: Pending.
-Photographic evidence upload: Pending.
+- [x] Hardware configuration
+- [x] Analog signal acquisition
+- [x] ADC voltage conversion
+- [x] Functional testing
+- [x] Multimeter verification
+- [x] Technical documentation
+- [x] Arduino source code
+- [x] Hardware photographic evidence
+- [x] Functional test photographic evidence
+- [ ] Multimeter photographic evidence
+
+**Overall status: Functional exercise complete.**
+
+The results demonstrate basic analog
+instrumentation verification and do not
+constitute formal sensor calibration.
