@@ -39,7 +39,6 @@ with modern automation and control system technologies.
 - macOS
 - GitHub
 
-
 ## Laboratory Exercise Progress
 
 | Exercise | Technical Focus | Practical Status | Documentation |
@@ -48,7 +47,9 @@ with modern automation and control system technologies.
 | [02](02-circuit-testing/) | Electrical Troubleshooting | Session Complete | Root Cause Unconfirmed |
 | [03](03-digital-input-output/) | Digital Input and Output Control | Complete | Evidence Pending |
 | [04](04-analog-joystick/) | Analog Instrumentation | Complete | Documented |
-| 05 | Sensor Integration | Planned | Pending |
+| [05](05-digital-turbine-instrumentation/) | Digital Turbine Instrumentation | Complete | Documented |
+| 06 | Temperature Sensor Integration | Planned | Pending |
+
 
 ## Technical Achievements
 
@@ -61,15 +62,26 @@ with modern automation and control system technologies.
 - Independent multimeter verification
 - Hardware troubleshooting
 - Technical documentation and evidence management
+- Rotary encoder integration
+- Digital pulse and direction detection
+- Simulated turbine pressure monitoring
+- Multi-threshold warning and alarm logic
+- Manual reset functionality
+- Functional control system verification
+
+
 
 ## Laboratory Performance
 
-- Practical laboratory exercises conducted: 4
-- Exercise READMEs completed: 4
-- Arduino source files documented: 3
-- Analog functional tests passed: 5 of 5
-- Exercise 04 supporting images: 9
+- Practical laboratory exercises conducted: 5
+- Exercise READMEs completed: 5
+- Arduino source files documented: 4
+- Exercise 04 functional tests passed: 5 of 5
+- Exercise 05 functional tests passed: 8 of 8
+- Combined Exercise 04 and 05 tests passed: 13 of 13
+- Supporting photographs for Exercises 04 and 05: 15
 - Independent analog voltage measurements: 2
+
 
 ## Next Development Phase
 
