@@ -109,18 +109,60 @@ against expected system behavior.
 - Timestamped data logging
 - HMI dashboard integration
 
-## 11. Project Status
+
+## 11. Supporting Photographic Evidence
+
+### Hardware Configuration
+
+![Circuit Configuration](Exercise_05_Evidence/circuit-configuration.jpeg)
+
+### Normal Pressure Monitoring
+
+![Normal Pressure](Exercise_05_Evidence/normal-pressure-test.jpeg)
+
+### High-Pressure Warning
+
+![High-Pressure Warning](Exercise_05_Evidence/high-pressure-warning.jpeg)
+
+### Low-Pressure Warning and Alarm
+
+![Low-Pressure Alarm](Exercise_05_Evidence/low-pressure-alarm.jpeg)
+
+### Manual Reset Verification
+
+![Manual Reset](Exercise_05_Evidence/manual-reset-test.jpeg)
+
+### High-Pressure Alarm
+
+![High-Pressure Alarm](Exercise_05_Evidence/high-pressure-alarm.jpeg)
+
+## 12. Arduino Source Code
+
+[View Arduino Source Code](Exercise_05_Turbine_Pressure_Simulation/Exercise_05_Turbine_Pressure_Simulation.ino)
+
+## 13. Verification Summary
+
+- Functional tests performed: 8
+- Functional tests passed: 8
+- Functional test success rate: 100%
+- Hardware photographs: 1
+- Functional test photographs: 5
+- Arduino source files: 1
+
+## 14. Project Status
 
 - [x] Hardware configuration
 - [x] Arduino programming
 - [x] Encoder integration
 - [x] Warning and alarm logic
 - [x] Functional testing
-- [x] Photographic evidence captured
-- [ ] Photographic evidence uploaded
-- [ ] Arduino source code uploaded
+- [x] Manual reset verification
+- [x] Photographic evidence uploaded
+- [x] Arduino source code uploaded
+- [x] Technical documentation
 
-**Overall status: Functional exercise complete.**
+**Overall status: Complete.**
 
 This independent educational prototype does not
 constitute an industrial safety protection system.
+
