@@ -18,7 +18,7 @@ Arduino Uno-compatible board, three-pin DHT11 module, breadboard, jumpers and US
 
 Pin order applies to this checked module; verify labels or continuity before using another module. Disconnect USB before rewiring. Each module pin must occupy a separate connected breadboard row.
 
-![Circuit overview](/evidence/circuit-overview.jpeg)
+See [test results](TEST_RESULTS.md) and [photo index](../evidence/README.md).
 
 ## Software and reproduction
 1. Install **DHT sensor library by Adafruit** and its required **Adafruit Unified Sensor** dependency through Arduino Library Manager. Exact installed library and IDE versions were not recorded.
