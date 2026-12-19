@@ -22,7 +22,7 @@ Pin order applies to this checked module; verify labels or continuity before usi
 
 ## Software and reproduction
 1. Install **DHT sensor library by Adafruit** and its required **Adafruit Unified Sensor** dependency through Arduino Library Manager. Exact installed library and IDE versions were not recorded.
-2. Open [Exercise_07_Temperature_Monitor.ino](Exercise_07_Exercise_07_Temperature_Monitor.ino).
+2. Open [Exercise_07_Temperature_Monitor.ino](Exercise_07_Temperature_Monitor.ino).
 3. Select the Arduino Uno board and current USB serial port; upload.
 4. Open Serial Monitor at **9600 baud**. Readings are requested approximately every two seconds; sensor read time adds overhead.
 5. Observe baseline readings. Gently cup a hand near the sensor without touching pins or introducing moisture, then remove it and observe recovery. Avoid flame, heat guns and wetting the sensor.
