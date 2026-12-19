@@ -40,7 +40,7 @@ Existing LED wiring can remain, but this sketch does not control the pressure al
 
 These are displayed sensor readings, not measurements checked against a reference instrument. Humidity decreased after the response test; temperature did not return to the initial 21 C in the supplied evidence. Do not claim full thermal recovery, calibration or quantified accuracy.
 
-See [test results](TEST_RESULTS.md) and [photo index](/evidence/README.md).
+[photo index](../evidence/README.md)
 
 ## Skills demonstrated
 Sensor pin identification using continuity, breadboard wiring, Arduino library integration, digital sensor acquisition, unit conversion, invalid-reading handling in code, serial monitoring and evidence documentation.
