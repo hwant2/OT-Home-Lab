@@ -1,132 +1,54 @@
+# Exercise 7 — Temperature and Humidity Monitoring
 
-# Operational Technology (OT) Home Lab
+**Author:** Harold Wanton  
+**Platform:** Arduino Uno-compatible board and DHT11 module  
+**Status:** Basic sensing, response and humidity recovery demonstrated; publication pending.
 
-**Author:** Harold Wanton
+## Objective
+Read a physical temperature/humidity sensor, convert Celsius to Fahrenheit, report readings over serial, and observe response to a nearby hand. This extends the OT home lab from simulated pressure to environmental sensor acquisition. It is a bench learning exercise, not turbine-temperature measurement or an industrial safety system.
 
-## Project Overview
+## Hardware and verified wiring
+Arduino Uno-compatible board, three-pin DHT11 module, breadboard, jumpers and USB data cable. With the blue grille facing the viewer and connector pins pointing down, continuity checks reported right pin connected to sensor G and center pin connected to V. Left pin is signal (S).
 
-This hands-on engineering laboratory focuses on the
-integration of mechanical systems, electrical
-instrumentation, embedded systems, industrial
-automation, and operational technology.
+| Module pin | Arduino |
+|---|---|
+| Left — S / data | D5 |
+| Center — VCC | 5V |
+| Right — GND | GND |
 
-The project bridges industrial maintenance experience
-with modern automation and control system technologies.
+Pin order applies to this checked module; verify labels or continuity before using another module. Disconnect USB before rewiring. Each module pin must occupy a separate connected breadboard row.
 
-## Technical Objectives
+![Circuit overview](evidence/circuit-overview.jpeg)
 
-- Electrical circuit construction and troubleshooting
-- Digital and analog signal processing
-- Microcontroller programming
-- Sensor integration and verification
-- Industrial instrumentation
-- PLC and control system fundamentals
-- Industrial communication protocols
-- OT cybersecurity
-- Systems engineering
+## Software and reproduction
+1. Install **DHT sensor library by Adafruit** and its required **Adafruit Unified Sensor** dependency through Arduino Library Manager. Exact installed library and IDE versions were not recorded.
+2. Open [Exercise_07_Temperature_Monitor.ino](Exercise_07_Temperature_Monitor/Exercise_07_Temperature_Monitor.ino).
+3. Select the Arduino Uno board and current USB serial port; upload.
+4. Open Serial Monitor at **9600 baud**. Readings are requested approximately every two seconds; sensor read time adds overhead.
+5. Observe baseline readings. Gently cup a hand near the sensor without touching pins or introducing moisture, then remove it and observe recovery. Avoid flame, heat guns and wetting the sensor.
 
-## Hardware and Software
+The sketch is reproduced from the code supplied in the lab conversation, not exported from the user's IDE. A reported build used 5,258 bytes of flash and 339 bytes of global RAM. An initial upload failed because the selected USB port was unavailable; later live readings demonstrate successful execution. The exact corrective action was not recorded. This package was not independently compiled.
 
-- Arduino Uno
-- Raspberry Pi Zero 2 W
-- Digital multimeter
-- Solderless breadboard
-- Joystick module
-- LEDs, resistors, and jumper wires
-- Arduino IDE
-- Python
-- Visual Studio Code
-- macOS
-- GitHub
+Existing LED wiring can remain, but this sketch does not control the pressure alarm or read the rotary encoder. No LED temperature alarm is implemented.
 
-## Laboratory Exercise Progress
+## Observed results
+| Stage | Temperature | Relative humidity |
+|---|---|---|
+| Baseline | 21.0 C / 69.8 F | 71–72% |
+| Response capture | 21.0 to 22.0 C / 69.8 to 71.6 F | 71% to a peak of 84% |
+| Recovery capture | 23.0 C / 73.4 F throughout capture | 73% down to 67% |
 
-| Exercise | Technical Focus | Practical Status | Documentation |
-|---|---|---|---|
-| [01](01-led-blink/) | LED Blink and Digital Output | Complete | Evidence Pending |
-| [02](02-circuit-testing/) | Electrical Troubleshooting | Session Complete | Root Cause Unconfirmed |
-| [03](03-digital-input-output/) | Digital Input and Output Control | Complete | Evidence Pending |
-| [04](04-analog-joystick/) | Analog Instrumentation | Complete | Documented |
-| [05](05-digital-turbine-instrumentation/) | Digital Turbine Instrumentation | Complete | Documented |
-| 06 | Temperature Sensor Integration | Planned | Pending |
+These are displayed sensor readings, not measurements checked against a reference instrument. Humidity decreased after the response test; temperature did not return to the initial 21 C in the supplied evidence. Do not claim full thermal recovery, calibration or quantified accuracy.
 
+See [test results](TEST_RESULTS.md) and [photo index](evidence/README.md).
 
-## Technical Achievements
+## Skills demonstrated
+Sensor pin identification using continuity, breadboard wiring, Arduino library integration, digital sensor acquisition, unit conversion, invalid-reading handling in code, serial monitoring and evidence documentation.
 
-- Arduino microcontroller programming
-- Digital input and output configuration
-- Electrical continuity and voltage testing
-- Active-low control logic
-- 10-bit analog-to-digital conversion
-- Two-axis analog position monitoring
-- Independent multimeter verification
-- Hardware troubleshooting
-- Technical documentation and evidence management
-- Rotary encoder integration
-- Digital pulse and direction detection
-- Simulated turbine pressure monitoring
-- Multi-threshold warning and alarm logic
-- Manual reset functionality
-- Functional control system verification
+## Remaining verification
+- Reference thermometer/hygrometer comparison and calibration.
+- Temperature return toward baseline.
+- Deliberately induced sensor-read failure and recovery test (handling exists in code but was not demonstrated).
+- Timestamped raw logging, long-duration reliability and exact sampling-interval measurement.
 
-
-
-## Laboratory Performance
-
-- Practical laboratory exercises conducted: 5
-- Exercise READMEs completed: 5
-- Arduino source files documented: 4
-- Exercise 04 functional tests passed: 5 of 5
-- Exercise 05 functional tests passed: 8 of 8
-- Combined Exercise 04 and 05 tests passed: 13 of 13
-- Supporting photographs for Exercises 04 and 05: 15
-- Independent analog voltage measurements: 2
-
-
-## Next Development Phase
-
-- Sensor integration
-- Temperature measurement
-- Analog signal conditioning
-- Raspberry Pi integration
-- Industrial communication protocols
-- Simulated turbine instrumentation
-
-
-## Industrial Applications
-
-- Gas turbine instrumentation and monitoring
-- Aerospace manufacturing automation
-- Industrial robotics
-- Equipment condition monitoring
-- PLC-controlled manufacturing systems
-- Industrial equipment troubleshooting
-
-## Engineering Methodology
-
-Each laboratory exercise will include:
-
-1. Technical objectives
-2. Equipment requirements
-3. Wiring and system configuration
-4. Source code
-5. Functional testing
-6. Measured results
-7. Troubleshooting observations
-8. Photographic evidence
-9. Industrial applications
-10. Lessons learned
-
-## Career Development
-
-This laboratory supports continued professional
-development in industrial automation, field service
-engineering, robotics, operational technology,
-and systems engineering.
-
-## Project Status
-
-Active development — December 2026.
-
-Practical exercises and documentation are tracked
-separately to maintain accurate project records.
+No physical turbine testing, PLC integration, industrial alarm validation or operational improvements are claimed.
